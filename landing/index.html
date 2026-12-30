@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aya's Portofolio</title>
+    <meta name="description"
+        content="Portofolio front end, admin & data entry, dan customer service — kerjaan yang rapi dan enak dipakai.">
+
+    <meta property="og:title" content="Aya's Portofolio">
+    <meta property="og:description"
+        content="Front end, admin & data entry, sampai layanan pelanggan — semuanya dikerjain rapi.">
+    <meta property="og:type" content="website">
+
+    <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Inter:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="progress-bar" id="progressBar"></div>
+
+    <header class="navbar" id="navbar">
+        <div class="navbar-inner">
+            <a href="index.html" class="navbar-name">Athaya Alifia Zahra</a>
+
+            <nav class="navbar-actions">
+                <div class="nav-dropdown" id="navDropdown">
+                    <button class="nav-dropdown-toggle" id="navDropdownToggle" aria-haspopup="true"
+                        aria-expanded="false">
+                        <span class="nav-dropdown-icon" aria-hidden="true">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <rect x="1" y="1" width="6" height="6" rx="1.5" stroke="currentColor"
+                                    stroke-width="1.4" />
+                                <rect x="9" y="1" width="6" height="6" rx="1.5" stroke="currentColor"
+                                    stroke-width="1.4" />
+                                <rect x="1" y="9" width="6" height="6" rx="1.5" stroke="currentColor"
+                                    stroke-width="1.4" />
+                                <rect x="9" y="9" width="6" height="6" rx="1.5" stroke="currentColor"
+                                    stroke-width="1.4" />
+                            </svg>
+                        </span>
+                        <span class="nav-dropdown-label" id="navDropdownLabel">Lihat portofolio</span>
+                        <span class="nav-dropdown-chevron" aria-hidden="true">
+                            <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                                <path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" stroke-width="1.6"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </span>
+                    </button>
+
+                    <ul class="nav-dropdown-menu" id="navDropdownMenu" role="menu">
+                        <li role="none">
+                            <a role="menuitem" href="../FE/index.html" data-label="Front end" data-icon="frontend"
+                                tabindex="-1">
+                                <span class="nav-item-icon" aria-hidden="true"><svg width="16" height="16"
+                                        viewBox="0 0 16 16" fill="none">
+                                        <path d="M5 4L1.5 8L5 12M11 4L14.5 8L11 12" stroke="currentColor"
+                                            stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg></span>
+                                Front end
+                            </a>
+                        </li>
+                        <li role="none">
+                            <a role="menuitem" href="../AdminData/index.html" data-label="Admin & data entry"
+                                data-icon="admin" tabindex="-1">
+                                <span class="nav-item-icon" aria-hidden="true"><svg width="16" height="16"
+                                        viewBox="0 0 16 16" fill="none">
+                                        <rect x="2" y="1.5" width="12" height="13" rx="1.5" stroke="currentColor"
+                                            stroke-width="1.4" />
+                                        <path d="M5 5.5H11M5 8H11M5 10.5H8.5" stroke="currentColor" stroke-width="1.4"
+                                            stroke-linecap="round" />
+                                    </svg></span>
+                                Admin & data entry
+                            </a>
+                        </li>
+                        <li role="none">
+                            <a role="menuitem" href="../CS/index.html" data-label="Customer service" data-icon="cs"
+                                tabindex="-1">
+                                <span class="nav-item-icon" aria-hidden="true"><svg width="16" height="16"
+                                        viewBox="0 0 16 16" fill="none">
+                                        <path
+                                            d="M8 1.5C4.4 1.5 1.5 4.1 1.5 7.3C1.5 8.5 1.9 9.6 2.6 10.5L1.8 13.8L5.2 12.8C6 13.2 6.9 13.4 8 13.4C11.6 13.4 14.5 10.8 14.5 7.6C14.5 4.4 11.6 1.5 8 1.5Z"
+                                            stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" />
+                                    </svg></span>
+                                Customer service
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <a href="#footer" class="navbar-icon-btn" aria-label="Kontak lewat email">
+                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                        <path d="M2.5 4.5H15.5V13.5H2.5V4.5Z" stroke="currentColor" stroke-width="1.4"
+                            stroke-linejoin="round" />
+                        <path d="M2.5 4.5L9 10L15.5 4.5" stroke="currentColor" stroke-width="1.4"
+                            stroke-linejoin="round" />
+                    </svg>
+                </a>
+
+                <a href="assets/cv.pdf" class="btn btn-accent navbar-cv" download>CV</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="top">
+
+        <section class="hero">
+
+            <div class="hero-inner">
+                <div class="hero-text">
+                    <span class="badge badge-hero reveal" data-reveal-order="1">
+                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                            <path
+                                d="M7 1.5L8.4 5.2L12.2 5.7L9.4 8.3L10.2 12L7 10.1L3.8 12L4.6 8.3L1.8 5.7L5.6 5.2L7 1.5Z"
+                                stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" />
+                        </svg>
+                        Open to work
+                    </span>
+
+                    <h1 class="hero-heading reveal" data-reveal-order="2">
+                        Lorem ipsum<br>
+                        BLM TAU CO <span class="highlight">anu <span class="highlight-emoji"
+                                aria-hidden="true">✏️</span>
+                            <svg class="squiggle" viewBox="0 0 220 20" preserveAspectRatio="none" aria-hidden="true">
+                                <path id="squigglePath"
+                                    d="M2 14 Q 20 2, 38 14 T 74 14 T 110 14 T 146 14 T 182 14 T 218 14" fill="none"
+                                    stroke="#D85A30" stroke-width="4" stroke-linecap="round" />
+                            </svg>
+                        </span>
+                    </h1>
+
+                    <p class="hero-subtext reveal" data-reveal-order="3">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                        labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                        laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
+                        voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat
+                        non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+                    </p>
+
+                    <a href="#summary" class="btn btn-accent btn-pill hero-cta reveal" data-reveal-order="4">
+                        lihat aja cuy
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                            <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="hero-photo-wrap">
+                    <div class="hero-blob hero-blob-1" aria-hidden="true"></div>
+                    <div class="hero-blob hero-blob-2" aria-hidden="true"></div>
+
+                    <div class="hero-photo" role="img" aria-label="Foto profil">
+                        <div class="hero-photo">
+                            <img src="../Images/Aya.jpeg" alt="Foto profil Athaya Alifia Zahra">
+                        </div>
+                    </div>
+
+                    <span class="sticker sticker-1" data-wobble>
+                        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                            <path d="M5 4L1.5 8L5 12M11 4L14.5 8L11 12" stroke="currentColor" stroke-width="1.4"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        Front end
+                    </span>
+                    <span class="sticker sticker-2" data-wobble>
+                        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                            <rect x="2" y="1.5" width="12" height="13" rx="1.5" stroke="currentColor"
+                                stroke-width="1.4" />
+                            <path d="M5 5.5H11M5 8H11M5 10.5H8.5" stroke="currentColor" stroke-width="1.4"
+                                stroke-linecap="round" />
+                        </svg>
+                        Admin
+                    </span>
+                    <span class="sticker sticker-3" data-wobble>
+                        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                            <path
+                                d="M8 1.5C4.4 1.5 1.5 4.1 1.5 7.3C1.5 8.5 1.9 9.6 2.6 10.5L1.8 13.8L5.2 12.8C6 13.2 6.9 13.4 8 13.4C11.6 13.4 14.5 10.8 14.5 7.6C14.5 4.4 11.6 1.5 8 1.5Z"
+                                stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" />
+                        </svg>
+                        CS
+                    </span>
+                </div>
+            </div>
+
+            <a href="#summary" class="scroll-hint" aria-label="Scroll ke bawah">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M3 6L8 11L13 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+            </a>
+        </section>
+
+        <section class="summary" id="summary">
+            <span class="badge badge-summary" data-inview>
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                    <path
+                        d="M2 7C2 4.2 4.2 2 7 2C9.8 2 12 4.2 12 7C12 9.8 9.8 12 7 12C6.2 12 5.5 11.8 4.9 11.5L2 12L2.7 9.4C2.3 8.7 2 7.9 2 7Z"
+                        stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" />
+                </svg>
+                Short things about me
+            </span>
+
+            <h2 class="summary-heading" data-inview>
+                Aboout me,<br>
+                Tapi bukan anu
+                <span aria-hidden="true">✏️</span>
+            </h2>
+
+            <p class="summary-text" data-inview>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
+                voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat
+                non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+            </p>
+
+            <ul class="skill-tags" data-inview-stagger>
+                <li class="skill-tag">HTML/CSS/JS</li>
+                <li class="skill-tag">Excel & sheets</li>
+                <li class="skill-tag">Data entry</li>
+                <li class="skill-tag">CRM tools</li>
+                <li class="skill-tag">Customer service</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer class="footer" id="footer">
+        <div class="footer-blob" aria-hidden="true"></div>
+
+        <div class="footer-inner">
+            <h2 class="footer-heading">Yuk ngobrol <span aria-hidden="true">✏️</span></h2>
+            <p class="footer-text">Ada kerjaan atau cuma mau nanya-nanya? Gas kontak aja, biasanya cepet bales.</p>
+
+            <ul class="footer-chips">
+                <li>
+                    <a class="chip" href="https://mail.google.com/mail/?view=cm&fs=1&to=workingathy@student.uns.ac.id"
+                        target="_blank" rel="noopener" data-wobble>
+                        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                            <path d="M2 4H14V12H2V4Z" stroke="currentColor" stroke-width="1.3"
+                                stroke-linejoin="round" />
+                            <path d="M2 4L8 8.5L14 4" stroke="currentColor" stroke-width="1.3"
+                                stroke-linejoin="round" />
+                        </svg>
+                        Email
+                    </a>
+                </li>
+                <li>
+                    <a class="chip" href="https://github.com/username-github-kamu" target="_blank" rel="noopener"
+                        data-wobble>
+                        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                            <path
+                                d="M8 1C4.1 1 1 4.1 1 8C1 11.1 3 13.7 5.8 14.6C6.2 14.7 6.3 14.4 6.3 14.2C6.3 14 6.3 13.5 6.3 12.8C4.4 13.2 4 11.9 4 11.9C3.7 11.2 3.2 11 3.2 11C2.5 10.5 3.3 10.5 3.3 10.5C4.1 10.6 4.5 11.3 4.5 11.3C5.2 12.5 6.3 12.2 6.7 12C6.8 11.5 7 11.1 7.2 10.9C5.7 10.7 4.1 10.1 4.1 7.4C4.1 6.7 4.4 6.1 4.8 5.6C4.7 5.4 4.5 4.7 4.9 3.8C4.9 3.8 5.4 3.6 6.3 4.3C6.7 4.2 7.3 4.1 8 4.1C8.7 4.1 9.3 4.2 9.7 4.3C10.6 3.6 11.1 3.8 11.1 3.8C11.5 4.7 11.3 5.4 11.2 5.6C11.6 6.1 11.9 6.7 11.9 7.4C11.9 10.1 10.3 10.7 8.7 10.9C9 11.1 9.2 11.6 9.2 12.3C9.2 13.3 9.2 14 9.2 14.2C9.2 14.4 9.3 14.7 9.8 14.6C12.6 13.6 14.6 11 14.6 8C14.6 4.1 11.5 1 8 1Z"
+                                stroke="currentColor" stroke-width="0.3" fill="currentColor" />
+                        </svg>
+                        GitHub
+                    </a>
+                </li>
+                <li>
+                    <a class="chip" href="https://linkedin.com" target="_blank" rel="noopener" data-wobble>
+                        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                            <rect x="1.5" y="1.5" width="13" height="13" rx="2" stroke="currentColor"
+                                stroke-width="1.3" />
+                            <path
+                                d="M5 6.5V11M5 4.3V4.32M8 11V6.5M8 6.5C8 6.5 8 6.5 8 6.5C8.4 5.9 9 5.5 9.8 5.5C11 5.5 11.5 6.3 11.5 7.7V11"
+                                stroke="currentColor" stroke-width="1.3" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                        LinkedIn
+                    </a>
+                </li>
+                <li>
+                    <a class="chip" href="assets/cv.pdf" download data-wobble>
+                        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                            <path d="M8 1.5V10M8 10L5 7M8 10L11 7" stroke="currentColor" stroke-width="1.3"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M2.5 11.5V13.5H13.5V11.5" stroke="currentColor" stroke-width="1.3"
+                                stroke-linecap="round" />
+                        </svg>
+                        Unduh CV
+                    </a>
+                </li>
+            </ul>
+
+            <p class="footer-closing">Designed & built by Athaya Alifia Zahra © 2026</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

@@ -1,10 +1,20 @@
-// Ambil isi CV dari data.json, lalu tampilkan ke halaman.
+// Dipakai oleh index.html dan riwayat.html.
+// Ambil isi CV dari data.json, lalu tampilkan ke halaman yang sedang dibuka.
 async function muatData() {
   try {
     const respons = await fetch('data.json');
     if (!respons.ok) throw new Error(`Status ${respons.status}`);
     const data = await respons.json();
-    tampilkanProfil(data.profil);
+    pasangTautan(data.profil);
+    if (document.getElementById('beranda')) {
+      tampilkanProfil(data.profil);
+      tampilkanCuplikan(data.riwayat);
+    }
+    if (document.getElementById('riwayat')) {
+      tampilkanRiwayat(data.riwayat);
+      // Isi baru muncul setelah data dimuat, jadi posisi #proyek disesuaikan lagi
+      if (location.hash) document.querySelector(location.hash)?.scrollIntoView();
+    }
   } catch (error) {
     console.error('data.json gagal dimuat:', error);
     tampilkanError();
@@ -33,7 +43,6 @@ function tampilkanProfil(profil) {
     ['Email', profil.email],
   ]);
 
-  pasangTautan(profil);
   hidupkanMaskot(profil.sapaan);
 }
 
@@ -61,6 +70,80 @@ function pasangTautan(profil) {
     tautan.href = alamat[tautan.dataset.tautan];
     if (tautan.dataset.teks) tautan.textContent = profil[tautan.dataset.teks];
   });
+}
+
+// Contoh hasil: "2024 – Sekarang (2 tahun)"
+// Kalau tahunSelesai kosong/null, durasi dihitung sampai tahun berjalan.
+function hitungDurasi(tahunMulai, tahunSelesai) {
+  if (!tahunMulai) return '';
+  const akhir = tahunSelesai || new Date().getFullYear();
+  const selisih = akhir - tahunMulai;
+  const lama = selisih > 0 ? ` (${selisih} tahun)` : '';
+
+  if (tahunSelesai === tahunMulai) return `${tahunMulai}`;
+  return `${tahunMulai} – ${tahunSelesai || 'Sekarang'}${lama}`;
+}
+
+// Ikon dan judul proyek di halaman utama
+function tampilkanCuplikan(riwayat) {
+  const cuplikan = document.getElementById('cuplikan-proyek');
+  riwayat
+    .filter((item) => item.kategori === 'Proyek')
+    .forEach((item) => {
+      cuplikan.appendChild(buatElemen('li', '', `${item.ikon} ${item.judul}`));
+    });
+}
+
+// Setiap riwayat masuk ke daftar sesuai kategorinya
+function tampilkanRiwayat(riwayat) {
+  riwayat.forEach((item) => {
+    const daftar = document.getElementById(`daftar-${item.kategori.toLowerCase()}`);
+    daftar.appendChild(buatKartu(item));
+  });
+}
+
+function buatElemen(tag, kelas, teks) {
+  const elemen = document.createElement(tag);
+  if (kelas) elemen.className = kelas;
+  if (teks) elemen.textContent = teks;
+  return elemen;
+}
+
+function buatKartu(item) {
+  const kartu = buatElemen('li', 'kartu');
+  kartu.dataset.kategori = item.kategori;
+
+  if (item.gambar) {
+    kartu.classList.add('kartu-utama');
+    const gambar = buatElemen('img', 'kartu-gambar');
+    gambar.src = item.gambar;
+    gambar.alt = `Tampilan ${item.judul}`;
+    kartu.appendChild(gambar);
+  }
+
+  const isi = buatElemen('div', 'kartu-isi');
+  if (item.ikon) {
+    const ikon = buatElemen('span', 'kartu-ikon', item.ikon);
+    ikon.setAttribute('aria-hidden', 'true');
+    isi.appendChild(ikon);
+  }
+
+  isi.append(
+    buatElemen('h3', '', item.judul),
+    buatElemen('p', 'kartu-instansi', item.instansi),
+  );
+  const durasi = hitungDurasi(item.tahun_mulai, item.tahun_selesai);
+  if (durasi) isi.appendChild(buatElemen('p', 'kartu-tahun', durasi));
+  isi.appendChild(buatElemen('p', 'kartu-deskripsi', item.deskripsi));
+
+  if (item.teknologi) {
+    const teknologi = buatElemen('ul', 'teknologi');
+    item.teknologi.forEach((nama) => teknologi.appendChild(buatElemen('li', '', nama)));
+    isi.appendChild(teknologi);
+  }
+
+  kartu.appendChild(isi);
+  return kartu;
 }
 
 // Maskot: ganti sapaan saat diklik, matanya mengikuti kursor
@@ -91,9 +174,9 @@ function tampilkanError() {
   const pesan = document.getElementById('pesan-error');
   pesan.textContent = 'Data CV gagal dimuat. Buka halaman ini lewat Live Server atau GitHub Pages, lalu muat ulang.';
   pesan.hidden = false;
-  document.getElementById('beranda').hidden = true;
-  document.getElementById('tentang').hidden = true;
-  document.getElementById('kontak').hidden = true;
+  document.querySelectorAll('main > section, footer').forEach((bagian) => {
+    bagian.hidden = true;
+  });
 }
 
 muatData();

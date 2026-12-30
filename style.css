@@ -27,13 +27,13 @@ body {
   line-height: 1.65;
 }
 
-h1, h2, p, ul, dl, dd { margin: 0; }
+h1, h2, h3, p, ul, dl, dd { margin: 0; }
 ul { padding: 0; list-style: none; }
 img, svg { display: block; max-width: 100%; }
 a { color: inherit; }
 [hidden] { display: none !important; }
 
-h1, h2 {
+h1, h2, h3 {
   font-family: var(--font-judul);
   font-weight: 600;
   line-height: 1.05;
@@ -67,7 +67,8 @@ h2 { font-size: clamp(2rem, 4vw, 3rem); }
 .navbar-nama { font-family: var(--font-judul); font-size: 1.5rem; font-weight: 600; }
 .navbar nav { display: flex; gap: 0.25rem; margin-right: -1rem; }
 .navbar nav a { padding: 0.4rem 1rem; border-radius: 99px; font-weight: 700; }
-.navbar nav a:hover { background: var(--latar); }
+.navbar nav a:hover,
+.navbar nav a[aria-current] { background: var(--latar); }
 
 /* Hero, dengan tepi bawah bergelombang */
 .hero { position: relative; background: var(--langit); padding-bottom: 40px; }
@@ -172,6 +173,90 @@ h2 { font-size: clamp(2rem, 4vw, 3rem); }
 .info dt { font-size: 0.9375rem; line-height: 1.4; }
 .info dd { font-weight: 800; line-height: 1.4; overflow-wrap: anywhere; }
 
+/* Ajakan ke halaman riwayat */
+.ajakan { background: var(--merah-muda); }
+.ajakan .wadah { padding-block: clamp(3rem, 7vw, 5rem); }
+.ajakan p { margin-top: 0.75rem; }
+.cuplikan { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-block: 1.75rem 2rem; }
+.cuplikan li {
+  padding: 0.45rem 1.1rem;
+  border-radius: 99px;
+  background: var(--latar);
+  font-weight: 700;
+}
+.ajakan .tombol { display: inline-block; }
+
+/* Bagian atas halaman riwayat */
+.kepala-halaman { background: var(--langit); }
+.kepala-halaman .wadah { padding-block: 2.5rem 3.5rem; }
+.kepala-halaman h1 { font-size: clamp(2.6rem, 6vw, 4.5rem); }
+.kepala-halaman .tagline { max-width: 42ch; }
+
+/* Pendidikan dan pengalaman */
+.riwayat { background: var(--merah-muda); }
+.riwayat-isi {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem clamp(2rem, 6vw, 5rem);
+  padding-block: clamp(3rem, 7vw, 5.5rem);
+}
+.daftar-riwayat { display: grid; gap: 2rem; margin-top: 1.75rem; }
+
+.kartu h3 { font-size: 1.5rem; line-height: 1.15; }
+.kartu-instansi { margin-top: 0.3rem; font-weight: 700; line-height: 1.4; }
+.kartu-tahun {
+  width: fit-content;
+  margin-top: 0.6rem;
+  padding: 0.15rem 0.85rem;
+  border-radius: 99px;
+  background: var(--latar);
+  font-size: 1rem;
+  font-weight: 700;
+}
+.kartu-deskripsi { margin-top: 0.6rem; line-height: 1.55; }
+
+/* Proyek */
+.proyek { padding-block: clamp(3rem, 7vw, 5.5rem); }
+.daftar-proyek {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 1.25rem;
+  margin-top: 2rem;
+}
+.daftar-proyek .kartu {
+  grid-column: span 4;
+  overflow: hidden;
+  border-radius: 32px;
+  background: var(--langit);
+  color: #1b2a4a;
+}
+.daftar-proyek .kartu:nth-child(4n + 2) { background: var(--kuning); }
+.daftar-proyek .kartu:nth-child(4n + 3) { background: var(--hijau); }
+.daftar-proyek .kartu:nth-child(4n) { background: var(--merah-muda); }
+.daftar-proyek .kartu-utama {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  align-items: center;
+}
+.daftar-proyek .kartu:nth-last-child(-n + 4) { grid-column: span 6; }
+.kartu-gambar {
+  width: calc(100% - 1.5rem);
+  margin: 1.5rem 0 1.5rem 1.5rem;
+  border-radius: 20px;
+}
+.daftar-proyek .kartu-isi { display: flex; flex-direction: column; height: 100%; padding: 1.75rem; }
+.kartu-utama .kartu-isi { height: auto; }
+.kartu-ikon { margin-bottom: 0.5rem; font-size: 2.75rem; line-height: 1.1; }
+.teknologi { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: auto; padding-top: 1.1rem; }
+.teknologi li {
+  padding: 0.1rem 0.8rem;
+  border-radius: 99px;
+  background: #ffffff;
+  font-size: 0.9375rem;
+  font-weight: 700;
+}
+
 /* Kontak */
 .kontak { background: var(--kuning); color: #1b2a4a; }
 .kontak-isi {
@@ -198,7 +283,14 @@ h2 { font-size: clamp(2rem, 4vw, 3rem); }
 
 /* Tablet kecil dan HP */
 @media (max-width: 760px) {
-  .hero-isi, .tentang { grid-template-columns: 1fr; }
+  .navbar-isi { min-height: 60px; }
+  .navbar-nama { font-size: 1.25rem; }
+  .navbar nav { gap: 0; margin-right: -0.4rem; }
+  .navbar nav a { padding-inline: 0.4rem; font-size: 0.9375rem; }
+  .hero-isi, .tentang, .riwayat-isi { grid-template-columns: 1fr; }
+  .daftar-proyek, .daftar-proyek .kartu-utama { grid-template-columns: 1fr; }
+  .daftar-proyek .kartu:nth-child(n) { grid-column: 1; }
+  .kartu-gambar { width: calc(100% - 2rem); margin: 1rem 1rem 0; }
   .info { grid-column: 1; }
   .hero-foto { max-width: 330px; justify-self: center; }
   .hero-foto img { aspect-ratio: 1; }
@@ -210,4 +302,8 @@ h2 { font-size: clamp(2rem, 4vw, 3rem); }
   html { scroll-behavior: auto; }
   .maskot.lompat { animation-duration: 1ms; }
   .tombol { transition: none; }
+}
+
+@media (max-width: 370px) {
+  .navbar-nama { display: none; }
 }

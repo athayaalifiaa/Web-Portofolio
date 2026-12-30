@@ -19,5 +19,156 @@
       "Jangan lupa save dan commit!",
       "Kalau ada bug, tarik napas dulu."
     ]
-  }
+  },
+  "riwayat": [
+    {
+      "kategori": "Pendidikan",
+      "judul": "S1 Pendidikan Informatika dan Komputer",
+      "instansi": "Universitas Sebelas Maret",
+      "tahun_mulai": 2024,
+      "tahun_selesai": null,
+      "deskripsi": "Mempelajari pemrograman web, Laravel, basis data, dan teknologi pembelajaran, lewat kuliah maupun praktikum."
+    },
+    {
+      "kategori": "Pendidikan",
+      "judul": "Rekayasa Perangkat Lunak",
+      "instansi": "SMK Muhammadiyah 1 Wonosobo",
+      "tahun_mulai": 2021,
+      "tahun_selesai": 2024,
+      "deskripsi": "Mempelajari dasar pemrograman, basis data, dan pengembangan web, serta mengerjakan proyek website sekolah."
+    },
+    {
+      "kategori": "Pengalaman",
+      "judul": "Staf Administrasi (Magang)",
+      "instansi": "Badan Kepegawaian Daerah Wonosobo",
+      "tahun_mulai": 2022,
+      "tahun_selesai": 2023,
+      "deskripsi": "Memasukkan, memvalidasi, dan memperbarui data pegawai di sistem, serta merapikan data dalam jumlah besar dengan Microsoft Excel."
+    },
+    {
+      "kategori": "Pengalaman",
+      "judul": "Ketua Angkatan",
+      "instansi": "PASKIBRA UNS",
+      "tahun_mulai": 2025,
+      "tahun_selesai": 2026,
+      "deskripsi": "Memimpin dan mengoordinasi anggota angkatan, serta menjaga kedisiplinan dan kekompakan tim."
+    },
+    {
+      "kategori": "Pengalaman",
+      "judul": "Sekretaris Pekan Hingar Bingar",
+      "instansi": "BEM KM UNY",
+      "tahun_mulai": 2026,
+      "tahun_selesai": 2026,
+      "deskripsi": "Mengurus surat-menyurat, undangan delegasi, dan koordinasi administrasi kepanitiaan."
+    },
+    {
+      "kategori": "Proyek",
+      "judul": "PawPal",
+      "instansi": "Proyek pribadi",
+      "tahun_mulai": null,
+      "tahun_selesai": null,
+      "deskripsi": "Website adopsi hewan. Aku merancang alur dari landing page, pencarian hewan, sampai formulir adopsi, sekaligus menentukan warna dan tipografinya.",
+      "ikon": "🐾",
+      "teknologi": [
+        "HTML",
+        "CSS",
+        "Bootstrap",
+        "JavaScript"
+      ],
+      "gambar": "Images/pawpal-landing.jpg"
+    },
+    {
+      "kategori": "Proyek",
+      "judul": "HAP!",
+      "instansi": "Proyek tim",
+      "tahun_mulai": null,
+      "tahun_selesai": null,
+      "deskripsi": "Aplikasi kantin digital. Aku berperan sebagai frontend developer yang mengerjakan antarmukanya dan menyelaraskan tampilan dengan kebutuhan tim.",
+      "ikon": "🍱",
+      "teknologi": [
+        "Flutter"
+      ]
+    },
+    {
+      "kategori": "Proyek",
+      "judul": "SADESA",
+      "instansi": "Proyek tim",
+      "tahun_mulai": null,
+      "tahun_selesai": null,
+      "deskripsi": "Sistem informasi desa berbasis web. Aku mengembangkan fitur berita dan informasi desa.",
+      "ikon": "🏡",
+      "teknologi": [
+        "Laravel"
+      ]
+    },
+    {
+      "kategori": "Proyek",
+      "judul": "The 16 Room",
+      "instansi": "Proyek tim",
+      "tahun_mulai": 2026,
+      "tahun_selesai": 2026,
+      "deskripsi": "Game petualangan berbasis web bertema 16 tipe kepribadian MBTI. Wireframe dan tampilannya disusun dengan Figma dan Canva.",
+      "ikon": "🌲",
+      "teknologi": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Figma"
+      ]
+    },
+    {
+      "kategori": "Proyek",
+      "judul": "Nusantara Music Festival",
+      "instansi": "Proyek tim",
+      "tahun_mulai": null,
+      "tahun_selesai": null,
+      "deskripsi": "Website festival musik yang menampilkan informasi acara, daftar artis, genre, dan tiket.",
+      "ikon": "🎶",
+      "teknologi": [
+        "HTML",
+        "CSS",
+        "Bootstrap"
+      ]
+    },
+    {
+      "kategori": "Proyek",
+      "judul": "Website Ulang Tahun Interaktif",
+      "instansi": "Proyek pribadi",
+      "tahun_mulai": null,
+      "tahun_selesai": null,
+      "deskripsi": "Kartu ucapan dalam bentuk website, lengkap dengan musik latar, mini game, dan kue ulang tahun yang bisa dimainkan.",
+      "ikon": "🎂",
+      "teknologi": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ]
+    },
+    {
+      "kategori": "Proyek",
+      "judul": "Galeri Foto dan Lowongan Kerja",
+      "instansi": "Praktikum kuliah",
+      "tahun_mulai": null,
+      "tahun_selesai": null,
+      "deskripsi": "Galeri foto PHP dengan fitur upload, hapus, dan log aktivitas, serta aplikasi lowongan kerja Laravel dengan pencarian, filter, dan pagination.",
+      "ikon": "💼",
+      "teknologi": [
+        "PHP",
+        "Laravel",
+        "MySQL"
+      ]
+    },
+    {
+      "kategori": "Proyek",
+      "judul": "Website Pembayaran SPP",
+      "instansi": "Proyek SMK",
+      "tahun_mulai": null,
+      "tahun_selesai": null,
+      "deskripsi": "Website pembayaran SPP sekolah yang kubuat sebagai tugas Rekayasa Perangkat Lunak di SMK.",
+      "ikon": "💳",
+      "teknologi": [
+        "Laravel"
+      ]
+    }
+  ]
 }

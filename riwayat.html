@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Riwayat dan Proyek | Athaya Alifia Zahra</title>
+  <meta name="description" content="Riwayat pendidikan, pengalaman, dan proyek Athaya Alifia Zahra.">
+
+  <link rel="icon" href="Images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500..700&family=Nunito:wght@400..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="lewati" href="#konten">Lewati ke konten</a>
+
+  <header class="navbar">
+    <div class="wadah navbar-isi">
+      <a class="navbar-nama" href="index.html">Athaya</a>
+      <nav aria-label="Navigasi utama">
+        <a href="index.html#tentang">Tentang</a>
+        <a href="riwayat.html" aria-current="page">Riwayat</a>
+        <a href="#proyek">Proyek</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Isi CV dimuat dari data.json lewat script.js -->
+  <main id="konten">
+
+    <p class="pesan-error wadah" id="pesan-error" role="alert" hidden></p>
+
+    <section class="kepala-halaman">
+      <div class="wadah">
+        <h1>Riwayat dan proyekku</h1>
+        <p class="tagline">Tempat aku belajar, pengalamanku, dan semua yang pernah aku buat.</p>
+      </div>
+    </section>
+
+    <section class="riwayat" id="riwayat">
+      <div class="wadah riwayat-isi">
+        <div>
+          <h2>Pendidikan</h2>
+          <ul class="daftar-riwayat" id="daftar-pendidikan"></ul>
+        </div>
+        <div>
+          <h2>Pengalaman</h2>
+          <ul class="daftar-riwayat" id="daftar-pengalaman"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="proyek wadah" id="proyek">
+      <h2>Yang pernah aku buat</h2>
+      <ul class="daftar-proyek" id="daftar-proyek"></ul>
+    </section>
+
+  </main>
+
+  <footer class="kontak" id="kontak">
+    <div class="wadah kontak-isi">
+      <div>
+        <h2>Yuk, ngobrol!</h2>
+        <p>Punya info magang atau mau bikin proyek web bareng? Kirim pesan aja.</p>
+      </div>
+      <ul>
+        <li><a data-tautan="email" data-teks="email"></a></li>
+        <li><a data-tautan="github" target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

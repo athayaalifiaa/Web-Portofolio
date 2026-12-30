@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Athaya Alifia Zahra | Portofolio</title>
+  <meta name="description" content="CV dan portofolio Athaya Alifia Zahra, mahasiswa Pendidikan Informatika dan Komputer UNS.">
+
+  <link rel="icon" href="Images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500..700&family=Nunito:wght@400..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="lewati" href="#konten">Lewati ke konten</a>
+
+  <header class="navbar">
+    <div class="wadah navbar-isi">
+      <a class="navbar-nama" href="#beranda">Athaya</a>
+      <nav aria-label="Navigasi utama">
+        <a href="#tentang">Tentang</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Isi CV dimuat dari data.json lewat script.js -->
+  <main id="konten">
+
+    <p class="pesan-error wadah" id="pesan-error" role="alert" hidden></p>
+
+    <section class="hero" id="beranda">
+      <div class="wadah hero-isi">
+        <div class="hero-teks">
+          <h1 id="nama"></h1>
+          <p class="tagline" id="tagline"></p>
+          <div class="hero-aksi">
+            <a class="tombol" data-tautan="email">Kirim email</a>
+            <a class="tombol tombol-putih" data-tautan="github" target="_blank" rel="noopener">Lihat GitHub</a>
+          </div>
+        </div>
+
+        <div class="hero-foto">
+          <img id="foto" alt="">
+          <p class="balon" id="balon" aria-live="polite"></p>
+          <button class="maskot" id="maskot" type="button" aria-label="Sapa maskot gelas">
+            <svg viewBox="0 0 140 190" aria-hidden="true">
+              <path d="M84 50 98 8l20-3" fill="none" stroke="#ff7a1a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M18 58h104l-11 112a14 14 0 0 1-14 12H43a14 14 0 0 1-14-12Z" fill="#fff"/>
+              <path d="M22 84q12-9 24 0t24 0 24 0 24 0l-8 82a10 10 0 0 1-10 9H40a10 10 0 0 1-10-9Z" fill="#a9d56b"/>
+              <path d="M18 58h104l-11 112a14 14 0 0 1-14 12H43a14 14 0 0 1-14-12Z" fill="none" stroke="#1b2a4a" stroke-width="5" stroke-linejoin="round"/>
+              <rect x="10" y="44" width="120" height="17" rx="8.5" fill="#fff" stroke="#1b2a4a" stroke-width="5"/>
+              <circle cx="51" cy="116" r="12" fill="#fff"/><circle cx="89" cy="116" r="12" fill="#fff"/>
+              <g id="mata" fill="#1b2a4a"><circle cx="51" cy="116" r="7"/><circle cx="89" cy="116" r="7"/></g>
+              <path d="M61 131q9 11 18 0" fill="none" stroke="#1b2a4a" stroke-width="4.5" stroke-linecap="round"/>
+              <ellipse cx="37" cy="133" rx="7" ry="4.5" fill="#ff9d8a"/><ellipse cx="103" cy="133" rx="7" ry="4.5" fill="#ff9d8a"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="tentang wadah" id="tentang">
+      <h2>Tentang aku</h2>
+      <div class="tentang-isi" id="tentang-isi"></div>
+      <dl class="info" id="info"></dl>
+    </section>
+
+  </main>
+
+  <footer class="kontak" id="kontak">
+    <div class="wadah kontak-isi">
+      <div>
+        <h2>Yuk, ngobrol!</h2>
+        <p>Punya info magang atau mau bikin proyek web bareng? Kirim pesan aja.</p>
+      </div>
+      <ul>
+        <li><a data-tautan="email" data-teks="email"></a></li>
+        <li><a data-tautan="github" target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

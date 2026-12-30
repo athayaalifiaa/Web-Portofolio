@@ -1,0 +1,23 @@
+{
+  "profil": {
+    "nama": "Athaya Alifia Zahra",
+    "nim": "",
+    "tagline": "Mahasiswa Pendidikan Informatika dan Komputer yang suka bikin web dan aplikasi.",
+    "email": "workingathy@gmail.com",
+    "github": "https://github.com/athayaalifiaa",
+    "lokasi": "Sukoharjo, Jawa Tengah",
+    "foto": "Images/Aya.jpeg",
+    "tentang": [
+      "Halo! Aku mahasiswa S1 Pendidikan Informatika dan Komputer di Universitas Sebelas Maret, lulusan Rekayasa Perangkat Lunak SMK Muhammadiyah 1 Wonosobo. Sejak SMK aku sudah bikin proyek web, mulai dari website pembayaran SPP sampai sistem informasi desa.",
+      "Aku membuat tampilan dengan HTML, CSS, Bootstrap, dan JavaScript, lalu mengembangkan fitur aplikasi dengan Laravel dan Flutter. Di proyek tim, aku terbiasa berbagi tugas dan menyesuaikan tampilan dengan kebutuhan pengguna.",
+      "Sekarang aku sedang mencari kesempatan magang di bidang pengembangan web atau aplikasi."
+    ],
+    "sapaan": [
+      "Halo, salam kenal!",
+      "Klik aku lagi, dong!",
+      "Hari ini mau bikin web apa?",
+      "Jangan lupa save dan commit!",
+      "Kalau ada bug, tarik napas dulu."
+    ]
+  }
+}

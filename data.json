@@ -170,5 +170,43 @@
         "Laravel"
       ]
     }
+  ],
+  "keahlian": [
+    {
+      "nama": "HTML",
+      "skor": 85
+    },
+    {
+      "nama": "CSS",
+      "skor": 80
+    },
+    {
+      "nama": "Bootstrap",
+      "skor": 78
+    },
+    {
+      "nama": "Laravel",
+      "skor": 72
+    },
+    {
+      "nama": "JavaScript",
+      "skor": 70
+    },
+    {
+      "nama": "MySQL",
+      "skor": 68
+    },
+    {
+      "nama": "Flutter",
+      "skor": 65
+    },
+    {
+      "nama": "Git",
+      "skor": 65
+    },
+    {
+      "nama": "Figma",
+      "skor": 60
+    }
   ]
 }

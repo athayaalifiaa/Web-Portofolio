@@ -2,12 +2,13 @@
 // Ambil isi CV dari data.json, lalu tampilkan ke halaman yang sedang dibuka.
 async function muatData() {
   try {
-    const respons = await fetch('data.json');
+    const respons = await fetch('data.json', { cache: 'no-cache' });
     if (!respons.ok) throw new Error(`Status ${respons.status}`);
     const data = await respons.json();
     pasangTautan(data.profil);
     if (document.getElementById('beranda')) {
       tampilkanProfil(data.profil);
+      tampilkanKeahlian(data.keahlian);
       tampilkanCuplikan(data.riwayat);
     }
     if (document.getElementById('riwayat')) {
@@ -82,6 +83,36 @@ function hitungDurasi(tahunMulai, tahunSelesai) {
 
   if (tahunSelesai === tahunMulai) return `${tahunMulai}`;
   return `${tahunMulai} – ${tahunSelesai || 'Sekarang'}${lama}`;
+}
+
+// Label dan warna keahlian ditentukan dari skornya
+function tentukanLevel(skor) {
+  if (skor >= 85) return { label: 'Mahir', kelas: 'level-mahir' }; // hijau
+  if (skor >= 70) return { label: 'Menengah', kelas: 'level-menengah' }; // biru
+  return { label: 'Dasar', kelas: 'level-dasar' }; // oranye
+}
+
+// Progress bar berbentuk gelas: tinggi isinya sesuai skor
+function tampilkanKeahlian(keahlian) {
+  const daftar = document.getElementById('daftar-keahlian');
+  keahlian.forEach(({ nama, skor }) => {
+    const level = tentukanLevel(skor);
+    const item = buatElemen('li', level.kelas);
+
+    const gelas = buatElemen('div', 'gelas');
+    gelas.setAttribute('role', 'progressbar');
+    gelas.setAttribute('aria-label', nama);
+    gelas.setAttribute('aria-valuemin', 0);
+    gelas.setAttribute('aria-valuemax', 100);
+    gelas.setAttribute('aria-valuenow', skor);
+
+    const isi = buatElemen('div', 'gelas-isi');
+    isi.style.height = `${skor}%`;
+    gelas.append(isi, buatElemen('span', 'gelas-skor', `${skor}`));
+
+    item.append(gelas, buatElemen('h3', '', nama), buatElemen('span', 'badge', level.label));
+    daftar.appendChild(item);
+  });
 }
 
 // Ikon dan judul proyek di halaman utama

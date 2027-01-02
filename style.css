@@ -173,6 +173,82 @@ h2 { font-size: clamp(2rem, 4vw, 3rem); }
 .info dt { font-size: 0.9375rem; line-height: 1.4; }
 .info dd { font-weight: 800; line-height: 1.4; overflow-wrap: anywhere; }
 
+/* Keahlian: gelas yang terisi sesuai skor */
+.keahlian { background: var(--langit); }
+.keahlian .wadah { padding-block: clamp(3rem, 7vw, 5rem); }
+.keahlian p { margin-top: 0.75rem; }
+.daftar-keahlian {
+  display: grid;
+  grid-template-columns: repeat(9, 1fr);
+  gap: 3.75rem 1rem;
+  margin-top: 4.25rem;
+}
+.daftar-keahlian li { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.daftar-keahlian h3 { margin-top: 0.9rem; font-size: 1.1875rem; }
+
+.level-mahir { --isi: #7cc455; --badge: #2c701c; }
+.level-menengah { --isi: #6ba4f5; --badge: #2450a8; }
+.level-dasar { --isi: #ffb347; --badge: #ff9f2e; --teks-badge: #1b2a4a; }
+
+.gelas {
+  position: relative;
+  width: 84px;
+  height: 112px;
+  border: 4px solid #1b2a4a;
+  border-top-width: 0;
+  border-radius: 4px 4px 22px 22px;
+  background: #ffffff;
+}
+/* Tutup gelas */
+.gelas::before {
+  content: '';
+  position: absolute;
+  z-index: 1;
+  top: -6px;
+  left: -12px;
+  right: -12px;
+  height: 12px;
+  border: 4px solid #1b2a4a;
+  border-radius: 99px;
+  background: #ffffff;
+}
+/* Sedotan */
+.gelas::after {
+  content: '';
+  position: absolute;
+  top: -34px;
+  right: 14px;
+  width: 7px;
+  height: 34px;
+  border-radius: 99px 99px 0 0;
+  background: var(--aksen);
+  transform: rotate(12deg);
+}
+.gelas-isi {
+  position: absolute;
+  inset: auto 0 0;
+  border-radius: 0 0 17px 17px;
+  background: var(--isi);
+}
+.gelas-skor {
+  position: absolute;
+  inset: auto 0 1.1rem;
+  color: #1b2a4a;
+  font-family: var(--font-judul);
+  font-size: 1.75rem;
+  font-weight: 600;
+  line-height: 1;
+}
+.badge {
+  margin-top: 0.4rem;
+  padding: 0.1rem 0.8rem;
+  border-radius: 99px;
+  background: var(--badge);
+  color: var(--teks-badge, #ffffff);
+  font-size: 0.9375rem;
+  font-weight: 700;
+}
+
 /* Ajakan ke halaman riwayat */
 .ajakan { background: var(--merah-muda); }
 .ajakan .wadah { padding-block: clamp(3rem, 7vw, 5rem); }
@@ -281,6 +357,10 @@ h2 { font-size: clamp(2rem, 4vw, 3rem); }
 
 .pesan-error { padding-block: 3rem; font-weight: 700; }
 
+@media (max-width: 1040px) {
+  .daftar-keahlian { grid-template-columns: repeat(3, 1fr); }
+}
+
 /* Tablet kecil dan HP */
 @media (max-width: 760px) {
   .navbar-isi { min-height: 60px; }
@@ -306,4 +386,5 @@ h2 { font-size: clamp(2rem, 4vw, 3rem); }
 
 @media (max-width: 370px) {
   .navbar-nama { display: none; }
+  .daftar-keahlian { grid-template-columns: repeat(2, 1fr); }
 }
